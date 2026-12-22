@@ -1,0 +1,15 @@
+multi_goal_navigator:
+  ros__parameters:
+    arm: false
+    session_id: "E3_PILOT"
+    trial_id: "E3_LINEAR_PILOT_01"
+    mode: "e3_linear"
+    condition: "lora_kv1.02_kw1.01"
+    initial_x: -0.021
+    initial_y: -0.127
+    initial_yaw: 0.053986883736
+    linear_distance_m: 1.0
+    rotation_deg: 90.0
+    amcl_wait_s: 10.0
+    after_goal_s: 2.0
+    goal_timeout_s: 0.0

@@ -1,0 +1,18 @@
+{
+  "experiment": "E2",
+  "baud": 9600,
+  "poll_s": 0.2,
+  "pc_poll_s": 0.002,
+  "timeout_s": 2.0,
+  "drain_s": 2.0,
+  "dummy_bytes": 0,
+  "count": 250,
+  "seq_start": 1,
+  "rssi": true,
+  "robot_address": 2,
+  "pc_address": 0,
+  "channel": 2,
+  "distance_m": null,
+  "condition_note": "Candidate baseline; fixed geometry",
+  "pc_response_wait_s": 0.0
+}

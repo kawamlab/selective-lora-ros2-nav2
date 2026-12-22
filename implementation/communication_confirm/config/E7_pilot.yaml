@@ -1,0 +1,17 @@
+multi_goal_navigator:
+  ros__parameters:
+    arm: false
+    session_id: "E7_PILOT"
+    trial_id: "E7_PILOT_01"
+    mode: "e7"
+    condition: "wifi"
+    initial_x: -0.021
+    initial_y: -0.127
+    initial_yaw: 0.053986883736
+    goal_x: [1.242, -0.158, 1.235]
+    goal_y: [-0.158, -1.595, -1.529]
+    # Deliberately invalid until user confirms target yaws in rad.
+    goal_yaw: [999.0, 999.0, 999.0]
+    amcl_wait_s: 10.0
+    after_goal_s: 2.0
+    goal_timeout_s: 0.0

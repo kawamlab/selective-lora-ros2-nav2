@@ -1,0 +1,18 @@
+{
+  "experiment": "E1-A",
+  "baud": 9600,
+  "poll_s": 0.2,
+  "pc_poll_s": 0.002,
+  "timeout_s": 2.0,
+  "drain_s": 2.0,
+  "dummy_bytes": 0,
+  "count": 500,
+  "seq_start": 1,
+  "rssi": true,
+  "robot_address": 2,
+  "pc_address": 0,
+  "channel": 2,
+  "distance_m": null,
+  "condition_note": "Distance and obstruction recorded separately",
+  "pc_response_wait_s": 0.0
+}
